@@ -104,6 +104,7 @@
 | [0867-transpose-matrix](https://github.com/harshsoni13/LeetCodeList/tree/master/0867-transpose-matrix) |
 | [0944-delete-columns-to-make-sorted](https://github.com/harshsoni13/LeetCodeList/tree/master/0944-delete-columns-to-make-sorted) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/harshsoni13/LeetCodeList/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
+| [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/harshsoni13/LeetCodeList/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/harshsoni13/LeetCodeList/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2187-minimum-time-to-complete-trips](https://github.com/harshsoni13/LeetCodeList/tree/master/2187-minimum-time-to-complete-trips) |
 | [2280-minimum-lines-to-represent-a-line-chart](https://github.com/harshsoni13/LeetCodeList/tree/master/2280-minimum-lines-to-represent-a-line-chart) |
@@ -147,6 +148,7 @@
 | [0239-sliding-window-maximum](https://github.com/harshsoni13/LeetCodeList/tree/master/0239-sliding-window-maximum) |
 | [0643-maximum-average-subarray-i](https://github.com/harshsoni13/LeetCodeList/tree/master/0643-maximum-average-subarray-i) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/harshsoni13/LeetCodeList/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
+| [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/harshsoni13/LeetCodeList/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
 | [2269-find-the-k-beauty-of-a-number](https://github.com/harshsoni13/LeetCodeList/tree/master/2269-find-the-k-beauty-of-a-number) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/harshsoni13/LeetCodeList/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## Design
@@ -217,6 +219,7 @@
 | [0350-intersection-of-two-arrays-ii](https://github.com/harshsoni13/LeetCodeList/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0899-orderly-queue](https://github.com/harshsoni13/LeetCodeList/tree/master/0899-orderly-queue) |
 | [1657-determine-if-two-strings-are-close](https://github.com/harshsoni13/LeetCodeList/tree/master/1657-determine-if-two-strings-are-close) |
+| [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/harshsoni13/LeetCodeList/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
 | [2280-minimum-lines-to-represent-a-line-chart](https://github.com/harshsoni13/LeetCodeList/tree/master/2280-minimum-lines-to-represent-a-line-chart) |
 | [2491-divide-players-into-teams-of-equal-skill](https://github.com/harshsoni13/LeetCodeList/tree/master/2491-divide-players-into-teams-of-equal-skill) |
 | [3536-maximum-product-of-two-digits](https://github.com/harshsoni13/LeetCodeList/tree/master/3536-maximum-product-of-two-digits) |
